@@ -1,0 +1,40 @@
+/* Global resets */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section spacing */
+section {
+  padding: 70px 20px;
+}
+
+/* Heading style */
+section h2 {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Center content all sections */
+section {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  #home h1 {
+    font-size: 30px;
+  }
+  .project-card {
+    width: 95%;
+  }
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+}

@@ -1,0 +1,29 @@
+.snake-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150%;
+  z-index: -1;           /* 🔥 Important: behind everything */
+  overflow: hidden;
+  pointer-events: none;  /* No clicking issues */
+}
+
+.snake-line {
+  width: 200%;
+  opacity: 0.3;
+  animation: snakeMove 10s linear infinite;
+  position: absolute;
+  top: 20%;
+}
+
+@keyframes snakeMove {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-40%); }
+}
+
+/* 🔥 Scroll = Faster snake */
+html.scrolling .snake-line {
+  animation-duration: 3s;
+}
+

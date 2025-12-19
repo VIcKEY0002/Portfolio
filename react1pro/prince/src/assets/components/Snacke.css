@@ -1,0 +1,36 @@
+.snake-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.snake {
+  width: 200%;
+  animation: moveSnake 8s linear infinite;
+  position: absolute;
+  top: -50px;
+  opacity: 0.3;
+  transform: translateX(-20%);
+}
+
+@keyframes moveSnake {
+  0% {
+    transform: translateX(-20%);
+  }
+  100% {
+    transform: translateX(-80%);
+  }
+}
+
+/* SCROLL SPEED BOOST */
+body {
+  scroll-behavior: smooth;
+}
+
+html.scrolling .snake {
+  animation-duration: 3s; /* fast snake on scroll */
+}

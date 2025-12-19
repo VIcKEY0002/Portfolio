@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 40px;
+  }
+
+  input {
+    padding: 10px;
+    width: 250px;
+    font-size: 18px;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin-left: 10px;
+  }
+
+  #list {
+    margin-top: 30px;
+    text-align: left;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .task {
+    background: lightyellow;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+  }
+</style>
+</head>
+
+<body>
+
+<h2>To-Do List App</h2>
+
+<input id="taskInput" type="text" placeholder="Enter a task">
+<button id="addBtn">Add</button>
+
+<div id="list"></div>
+
+<script>
+document.getElementById("addBtn").addEventListener("click", () => {
+    let task = document.getElementById("taskInput").value;
+
+    if (task === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    let div = document.createElement("div");
+    div.className = "task";
+    div.innerText = task;
+
+    document.getElementById("list").appendChild(div);
+
+    document.getElementById("taskInput").value = ""; // clear input
+});
+</script>
+
+</body>
+</html>
